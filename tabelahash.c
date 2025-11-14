@@ -165,6 +165,7 @@ float hsh_fator_carga(Aluno** tab)
     return ((float)hsh_conta_alunos(tab) / M);
 }
 
+//Verifica se a tabela está vazia, se ela nem existir, retorna -1.
 int hsh_vazia(Aluno** tab)
 {
     if (tab == NULL)
